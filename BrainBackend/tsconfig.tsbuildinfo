@@ -1,0 +1,1 @@
+{"root":["./src/index.ts","./src/middleware/usermiddleware.ts","./src/models/linkschema.ts","./src/models/tagschema.ts","./src/models/contentschema.ts","./src/models/userschema.ts"],"version":"5.9.2"}
